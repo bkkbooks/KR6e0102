@@ -1,0 +1,69 @@
+canonical_identifier: bkk:krp/KR6e0102/v1
+canonical_location: https://kanripo.org/bkk/KR6e0102/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 註華嚴經題法界觀門頌
+  identifiers:
+    alt_id:
+    - T45n1885
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1885.xml
+    old_id: T45n1885
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0102_000.yaml, hash: 'sha256:08aaa2c284400df738bad11833dd1d9ce9d5c1454024117a000c51cff12687fa'}
+  - {seq: 1, filename: KR6e0102_001.yaml, hash: 'sha256:d1f3a2a066992f9f6145ac9bfb122ae6bade01c333f104da8813c3ebdd5e108a'}
+  - {seq: 2, filename: KR6e0102_002.yaml, hash: 'sha256:3a78d8d9a7696b6dcad11f55228e801130e4b66be056bfe1f484569d41c80996'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0102_000.markers.yaml, hash: 'sha256:437aeabcad21cf683c6aae0a82cedab3e49e671a8277c9765b8e10ea8b0b0fb8'}
+  - {seq: 1, role: markers, filename: assets/KR6e0102_001.markers.yaml, hash: 'sha256:6a8d9a2e4ecfe1b61f8b89f8ab0fcddb00eeaaf7d2e6159ce79f17698282770a'}
+  - {seq: 2, role: markers, filename: assets/KR6e0102_002.markers.yaml, hash: 'sha256:269294619be3e6e04a33cc640de9e7952e7962dea6e7740a9227611f2108ac34'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6e0102_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 註華嚴經題法界觀門頌引
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0102_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 9327
+  label: '華嚴七字經題法界觀三十門頌
+
+    卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6e0102_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 10105
+  label: '華嚴七字經題法界觀三十門頌
+
+    卷下'
+  type: juan
+  level: 1
+hash: sha256:628b40f7a140fb109fafb51caa65afa7f743e89b2dfb9b243dc178d3260156bb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
