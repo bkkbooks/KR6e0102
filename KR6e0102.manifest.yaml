@@ -21,11 +21,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6e0102_000.yaml, hash: 'sha256:208f8fe9ce5f72a5b08effbb34ffaab28cd00e8e1250b09476f41eabc631c2c4'}
+  - {seq: 0, filename: KR6e0102_000.yaml, hash: 'sha256:9eb0630af417faac6b41d3e6be87cc124253127be18dfb71c0d0b32ecb8fb4e7'}
   - {seq: 1, filename: KR6e0102_001.yaml, hash: 'sha256:1bfd0132c550f8e6fa7435ea41153af101694b0c2887b7db00242b7b8d20798c'}
   - {seq: 2, filename: KR6e0102_002.yaml, hash: 'sha256:7c632e039d9bcd5c070694b5c3ab8a20933be99be8f0ee0c297323d03f4e41d5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0102_000.markers.yaml, hash: 'sha256:e6dd6112eef63311bac1a5b32679a8a1665b3b27bc2c1d48c81dbdbba64140cd'}
+  - {seq: 0, role: markers, filename: assets/KR6e0102_000.markers.yaml, hash: 'sha256:2d82215fef877f8399ad7d7dd0dfb3dd86f9163e6ddd859634808704590761e5'}
   - {seq: 1, role: markers, filename: assets/KR6e0102_001.markers.yaml, hash: 'sha256:270f2014bf2c7d69b4cd92eded6b2f47410784cb4a9be734fc643781d1dee74e'}
   - {seq: 2, role: markers, filename: assets/KR6e0102_002.markers.yaml, hash: 'sha256:e81bcdf85686e16ae20413ee390f3f52f83f3b17e6ac9727cee5f8ce87d0efbb'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6e0102_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 註華嚴經題法界觀門頌引
@@ -63,7 +63,7 @@ table_of_contents:
     卷下'
   type: juan
   level: 1
-hash: sha256:2c95b3ce12405e705c272fc55e0f4d8950c67a1417325cab6c63ae4eeaf9d909
+hash: sha256:18478d8ec879019a263fff68094a7d21bca0340b0ff95e95f093bec2aa3152ab
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
